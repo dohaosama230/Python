@@ -15,3 +15,6 @@ A collection of daily exercises covering Python fundamentals, NumPy and Pandas, 
 ## Tools
 
 Python 3 · Jupyter · Google Colab · Git
+
+## Author
+Doha Osama Sobhy · [LinkedIn](https://linkedin.com/in/doha-osama-1578093a8)
