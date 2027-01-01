@@ -1,0 +1,8 @@
+i=0
+while i<=5:
+  try:
+    n=int(input("Write a number : "))
+    print("ok",n)
+  except ValueError:
+    print("Enter a valid number")
+  i=i+1
