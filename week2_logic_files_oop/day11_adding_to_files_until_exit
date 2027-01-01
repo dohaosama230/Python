@@ -1,0 +1,7 @@
+while True:
+  note=input("Write A note or press exit: ")
+  if note == "exit":
+    break
+  with open ("notes.txt","a",encoding="utf-8")as f:
+    f.write(note+"\n")
+print("saved")
